@@ -1,0 +1,6 @@
+{
+  "name": "JDM GARAGE TYCOON: OSAKA NIGHTS",
+  "description": "3D JDM garage, car restoration, stance tuning, dyno testing, and Japanese car auction tycoon simulator in Russian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
